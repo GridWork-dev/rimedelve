@@ -1,0 +1,25 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+extraction-no-way-en | Extraction | no-way | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells 3de0278cb3019756
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                     + climb out -------------------------+                     
+                     |no way home from here               |                     
+                     |fuel caches in hand 0               |                     
+                     |relics in hand 1                    |                     
+                     |climb at the entrance only          |                     
+                     |                                    |                     
+                     |> stay                              |                     
+                     |  climb out                         |                     
+                     |up/down move  enter choose  esc back|                     
+                     +------------------------------------+

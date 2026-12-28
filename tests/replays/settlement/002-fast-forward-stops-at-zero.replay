@@ -1,0 +1,17 @@
+rimedelve-replay 2
+ruin rescuex
+rules tests/replays/settlement/rules-fixture.txt
+ruin-hash 0xc88316e2043d86fb
+rules-hash 0xd79623c4f6d92790
+campaign-start 0x5f965ab24cbb56ef
+surface assets/levels/settlement.txt
+surface-ids assets/levels/settlement-ids.txt
+surface-hash 0xf089739d5e70ea90
+settlement settled
+ff 4000 campaign=0x9d0c207829dfce6d
+ff 4000 campaign=0x9d0c207829dfce6d
+tick 30 campaign=0xeb7899a79a410fd1
+descent party=volunteers options=default
+keys du
+end outcome=Extracted tick=264 state=0x2fb93c4f0b080d04 campaign=0x2deb9c20a2ee81e4
+campaign state=0x2deb9c20a2ee81e4

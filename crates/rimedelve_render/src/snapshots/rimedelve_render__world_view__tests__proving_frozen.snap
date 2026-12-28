@@ -1,0 +1,35 @@
+---
+source: crates/rimedelve_render/src/world_view.rs
+expression: frame_snapshot(&frozen_proving())
+---
+
+
+
+
+
+
+
+                       #
+                      ...
+                     .....
+                    #......
+                    #.......
+                    #........
+                    #..%.....                     .
+                    #...s...                     ...
+                    #......                     .....
+                     .....                     .......
+                      ...                     .........
+                       #                       #######
+
+
+
+
+
+
+
+
+torch 104  tick 64  hash 7a07e549f92914e0  FROZEN
+Guard down  Scout down  Torchbearer down  home 4/7  steps 35
+shade hits Guard -1 | Guard is down | the party freezes
+hash 7a07e549f92914e0

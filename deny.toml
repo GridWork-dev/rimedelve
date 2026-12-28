@@ -1,0 +1,42 @@
+# CI runs cargo-deny 0.22.0 as `cargo deny --locked check`:
+# advisories, bans, licenses and sources, all against Cargo.lock.
+
+[advisories]
+# Every advisory in the RustSec database fails the check. Add an entry here only with
+# the reason for the dependency:
+#   { id = "RUSTSEC-0000-0000", reason = "why this does not apply" }
+ignore = []
+
+[licenses]
+# Exactly the licences the dependency tree uses today. A new one fails the check and
+# requires a licence review before being listed here.
+allow = [
+    "0BSD",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "MIT",
+    "Unicode-3.0",
+    "Zlib",
+]
+confidence-threshold = 0.8
+
+[licenses.private]
+# The private workspace crates declare their licences. This check audits dependencies.
+ignore = true
+
+[bans]
+# Duplicates come from wgpu and winit's own dependencies, which are pinned and not ours
+# to unify. They are listed in the output, and do not fail the check.
+multiple-versions = "warn"
+# A `*` version requirement is never a pin.
+wildcards = "deny"
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []

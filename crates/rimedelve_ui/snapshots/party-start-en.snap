@@ -1,0 +1,41 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+party-start-en | Party | start | en | 1280x800
+ui 106x33 scale 2 locale en
+ui_cells 9488e6b76a3b6b32
+tofu 0 misses 0
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
++ party -------------------------------------------------------------------------------------------------+
+|torch 30                                                                                                |
+|Guard 12/12 ########                                                                                    |
+|Scout 9/9 ########                                                                                      |
+|Torchbearer 9/9 ########                                                                                |
+|home 7/7                                                                                                |
+|7 workers at home                                                                                       |
++--------------------------------------------------------------------------------------------------------+

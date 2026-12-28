@@ -1,0 +1,3 @@
+# English: one thing is "one", every other number is "other".
+one: n = 1
+other:

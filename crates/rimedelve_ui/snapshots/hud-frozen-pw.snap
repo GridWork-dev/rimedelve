@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-frozen-pw | Hud | frozen | pw | 960x576
+ui 80x24 scale 2 locale pw
+ui_cells 07db88b455109597
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ｔｏｒｃｈ　３  ｔｉｃｋ　１３０  ＶＯＬＵＮＴＥＥＲＳ  ＦＲＯＺＥＮ            
+Ｇ　ｄｏｗｎ  Ｓ　ｄｏｗｎ  Ｔ　ｄｏｗｎ  ｈｏｍｅ　１／７                      
+ｔｈｅ　ｐａｒｔｙ　ｆｒｅｅｚｅｓ                                              
+[ｍｅｎｕ] [ｌｏｇ] [ｔｈｅｒｍａｌ]

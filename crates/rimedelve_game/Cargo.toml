@@ -1,0 +1,16 @@
+[package]
+name = "rimedelve_game"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+rimedelve_sim.workspace = true
+rimedelve_world.workspace = true
+rimedelve_proto.workspace = true
+hecs.workspace = true

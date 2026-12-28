@@ -1,0 +1,35 @@
+---
+source: crates/rimedelve_render/src/world_view.rs
+expression: "frame_snapshot(&proving_after(\"s.....\"))"
+---
+
+
+
+
+
+
+
+                       #
+                      ...
+                     .....
+                    #......
+                    #.......
+                    #........
+                    #..v.....                     .
+                    #...S...                     ...
+                    #......                     .....
+                     .....                     .......
+                      ...                     .........
+                       #                       #######
+
+
+
+
+
+
+
+
+torch 114  tick 24  hash 6880da144ffc84c4
+Guard 6/6  Scout 4/4  Torchbearer down  home 4/7  steps 35
+shade hits Torchbearer -1 | Torchbearer is down
+hash 6880da144ffc84c4

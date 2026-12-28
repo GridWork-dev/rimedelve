@@ -1,0 +1,75 @@
+---
+source: crates/rimedelve_client/src/cli.rs
+expression: "dump_snapshot(\"wwdw\")"
+---
+
+
+
+
+
+
+
+                             #######
+                            #...>...#
+                            #.......#
+                            #.......#
+                            #.......
+                             ##.###
+                             .....     .
+                              ###     #.###
+                                     .......
+                                    ........#
+                                     .......
+                                      #####
+
+
+
+
+
+
+
+
+ui 106x40 scale 1 locale en
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+torch 117  tick 12  hash ed489887979bef76
+Guard 6/6  Scout 4/4  Torchbearer 4/4  home 4/7  steps 24
+
+[menu] [log] [thermal]
+ui_cells 31e79220db4b30b0
+state f8b113f06a9b4fbf
+hash ed489887979bef76

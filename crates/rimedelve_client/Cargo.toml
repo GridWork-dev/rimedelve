@@ -1,0 +1,56 @@
+[package]
+name = "rimedelve_client"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+# Every feature is off by default, in release builds too.
+[features]
+default = []
+# Run graphics tests on a hardware adapter.
+gpu-tests = []
+
+[dependencies]
+rimedelve_sim.workspace = true
+rimedelve_world.workspace = true
+rimedelve_proto.workspace = true
+rimedelve_game.workspace = true
+rimedelve_render.workspace = true
+rimedelve_ui.workspace = true
+rimedelve_save.workspace = true
+winit.workspace = true
+wgpu.workspace = true
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+pollster.workspace = true
+png.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen.workspace = true
+wasm-bindgen-futures.workspace = true
+js-sys.workspace = true
+console_error_panic_hook.workspace = true
+web-sys = { workspace = true, features = [
+    "Performance",
+    "Document",
+    "Element",
+    "Event",
+    "EventTarget",
+    "HtmlCanvasElement",
+    "HtmlElement",
+    "KeyboardEvent",
+    "Location",
+    "Navigator",
+    "Storage", # window.localStorage, where the browser build keeps the settings
+    "Window",
+    "UrlSearchParams",
+    "console",
+] }
+
+[dev-dependencies]
+insta.workspace = true

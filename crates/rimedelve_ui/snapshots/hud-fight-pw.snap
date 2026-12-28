@@ -1,0 +1,41 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-fight-pw | Hud | fight | pw | 1280x800
+ui 106x33 scale 2 locale pw
+ui_cells 2fc0d51fca6737e5
+tofu 0 misses 0
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+ｔｏｒｃｈ　１７  ｔｉｃｋ　４２  ｈａｓｈ　０１２３４５６７８９ａｂｃｄｅｆ  ＴＨＥＲＭＡＬ              
+Ｇｕａｒｄ　５／１２  Ｓｃｏｕｔ　９／９  Ｔｏｒｃｈｂｅａｒｅｒ　２／９  ｈｏｍｅ　７／７  ｓｔｅｐｓ　５
+ｙｏｕ　ｈｉｔ　ｈｕｓｋ　－２　（３　ｌｅｆｔ） | ｓｐｉｔｔｅｒ　ｎｏｔｉｃｅｓ　ｙｏｕ | ｈｕｓｋ　ｈｉ
+[ｍｅｎｕ] [ｌｏｇ] [ｔｈｅｒｍａｌ]

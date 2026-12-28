@@ -1,0 +1,35 @@
+---
+source: crates/rimedelve_render/src/world_view.rs
+expression: frame_snapshot(&melted)
+---
+
+
+
+
+
+
+
+
+
+
+
+                                   ##### ##
+                                  #~~E~~#~~~
+                                  #~~~~>'~~~#
+                                  #~~~~~#~~~
+                                   ##### ##
+
+
+
+
+
+
+
+
+
+
+
+torch 110  tick 276  hash ddfd222801e786f4
+Guard 6/6  Scout 4/4  Torchbearer 4/4  home 4/7  steps 2
+the door melts
+hash ddfd222801e786f4

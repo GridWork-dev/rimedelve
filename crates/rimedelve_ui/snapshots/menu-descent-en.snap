@@ -1,0 +1,23 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+menu-descent-en | Menu | descent | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells a44da68159f0c7f1
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                     + Rimedelve -------------------------+                     
+                     |> resume                            |                     
+                     |  settings                          |                     
+                     |  quit                              |                     
+                     |up/down move  enter choose  esc back|                     
+                     +------------------------------------+

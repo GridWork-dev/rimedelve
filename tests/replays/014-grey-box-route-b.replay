@@ -1,0 +1,24 @@
+rimedelve-replay 1
+level grey-box
+rules assets/data/rules.txt
+party villagers
+level-hash 0xdbad5eeb55a25e8b
+rules-hash 0x1e897939f8affc08
+keys dcccsssssd
+check 10 state=0x2fe2a1f94d4f320d
+keys dccddddddd
+check 20 state=0xb174fbe15f4438e4
+keys dde.ccccee
+check 30 state=0x10621a36f816e1ba
+keys ddddcccddd
+check 40 state=0x07ef051794787fd7
+keys dddddee.cc
+check 50 state=0x220d9e6863136e04
+keys eddddcc.zz
+check 60 state=0x4ab46d0b92c747c9
+keys cddddddddd
+check 70 state=0x7c3f87e5b33e5578
+keys wwwwwwweee
+check 80 state=0xe3105b675e525657
+keys ecu
+end outcome=Extracted tick=332 state=0x959ae4a03d0030ae

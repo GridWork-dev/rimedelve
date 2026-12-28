@@ -1,0 +1,10 @@
+# Setup downloads Regular and checks its digest. The game draws glyphs at run time.
+
+font-family: JetBrains Mono 2.304 (Regular)
+release: JetBrains/JetBrainsMono, tag v2.304, file fonts/ttf/JetBrainsMono-Regular.ttf
+source-url: https://raw.githubusercontent.com/JetBrains/JetBrainsMono/v2.304/fonts/ttf/JetBrainsMono-Regular.ttf
+font: JetBrainsMono-Regular.ttf
+font-sha256: a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f
+licence: OFL-JetBrainsMono.txt
+licence-sha256: 30f0c136e3c88e422d0791acd97238870f9054a9729bc34cf2ff0d4ed8cac4ad
+stretch: 1200

@@ -1,0 +1,13 @@
+# Where the Latin bitmap font comes from, with the checksums of the upstream files and of the pack.
+# tools/prepare-assets.py builds the pack from the pixel rows in this folder.
+
+release: Fusion Pixel Font 2026.11.10 (TakWolf/fusion-pixel-font, GitHub release 2026.11.10, published 2026-11-09)
+source-archive: fusion-pixel-font-12px-monospaced-bdf-v2026.11.10.zip
+source-archive-sha256: bbf8efa39f165dee5e52ed1c2ccc21f7d7d32dd6e536190cba55065220b2c0a5
+bdf: fusion-pixel-12px-monospaced-latin.bdf (FONT_VERSION "2026.11.10", FONTBOUNDINGBOX 12 12 0 -2, ascent 10, descent 2, cap height 8, x-height 6)
+bdf-sha256: 98f4556252e3f2b7be844c0ac7428772686c734872325c7d716698b8b899378d
+pack: assets/fonts/fusion-pixel-12-latin.pack
+pack-sha256: 2db2d23493eb2ccce6bfb5e295a61836d64d377a4f1f8993b54c9ed5568fc428
+licence: assets/fonts/LICENSE-OFL.txt
+reserved-font-name: none declared
+sha256: bc518cf64b8032c07690f33cc270c35c179255a6ac8efa7c165ebae7e8f76a63

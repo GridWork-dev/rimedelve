@@ -1,0 +1,3 @@
+# The languages that ship, one tag per line. English is the only one so far. To add a language, add
+# its <tag>.txt, the plural and wrap files and the font pack that it names, and one line here.
+en

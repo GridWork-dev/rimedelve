@@ -1,0 +1,8 @@
+rimedelve-replay 1
+level scaffold
+rules assets/data/rules.txt
+party villagers
+level-hash 0x1fe42d85312992e4
+rules-hash 0x1e897939f8affc08
+keys wwdw
+end outcome=Ongoing tick=12 state=0xf8b113f06a9b4fbf

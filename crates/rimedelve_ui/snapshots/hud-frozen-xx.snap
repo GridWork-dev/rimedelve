@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-frozen-xx | Hud | frozen | xx | 960x576
+ui 80x24 scale 2 locale xx
+ui_cells 38bb1e44e4abf9f3
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+火把 3  回合 130  校验 0123456789abcdef  志愿者  冻僵                           
+卫兵 倒下  斥候 倒下  持火者 倒下  在家 1/7  距离 -                             
+队伍冻僵了                                                                      
+[菜单] [日志] [热感视觉]

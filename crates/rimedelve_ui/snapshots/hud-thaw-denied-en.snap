@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-thaw-denied-en | Hud | thaw-denied | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells cb8944d1d60fe79e
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+torch 17  tick 0  hash 0123456789abcdef  frozen parties: 2                      
+Guard 12/12  Scout 9/9  Torchbearer 9/9  home 7/7  steps 5                      
+not enough torch to thaw (30 needed) | f thaws the frozen party (30)            
+[menu] [log] [thermal] [rescue]

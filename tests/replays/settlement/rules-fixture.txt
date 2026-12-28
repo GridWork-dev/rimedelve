@@ -1,0 +1,176 @@
+# Rules for the settlement replays 002 to 004: a copy of assets/data/rules.txt with two values
+# changed. `[fuel] start` is 12 units, so the furnace runs dry after about 150 surface ticks instead
+# of about 2,500, and `[upgrade lantern] relics` is 1, because the test ruin holds one relic. This
+# file does not follow later changes of the real rules: a replay stores the hash of its rules.
+# Whole numbers only; `#` starts a comment. Every number is a tuning value: changing one changes no
+# code. Temperatures are in sixteenths of a degree Celsius (-160 is -10 C).
+
+[torch]
+start = 120            # torch units at the start of a descent
+light = 6              # light level at the party's cell
+light_dim = 3          # light level while the Torchbearer is down
+
+[cost]                 # torch units per action; a blocked move costs nothing
+move_orthogonal = 1
+move_diagonal = 1      # the same as a straight move
+wait = 1
+attack = 2
+thermal_per_step = 1   # extra, each step the sight is on
+climb = 1              # climbing out at the entrance, the same as a wait
+pickup = 0             # walking onto a cache or relic is free
+
+[cold]
+per_action = 1         # warmth the cold takes each action once the torch is out
+
+[thermal]
+range = 6              # tiles, Chebyshev
+max_walls = 1          # walls the sight reaches through
+wall_loss = 2          # signal lost per wall
+frost_threshold = -160 # at or below this a body gives off nothing
+
+[ice]                  # how the sim's ice level becomes game rules
+door_seals_at = 40     # sim ice level at which an unmelted door seals
+water_freezes_at = 40  # sim ice level at which water becomes walkable ice
+water_thaws_at = 0     # ice at or below this and no one on the cell: ice goes back to water
+settle_ticks = 256     # sim ticks that run before a ruin descent starts
+stair_zone = 3         # no door may stand within this many tiles (Chebyshev) of a stair
+lamp_temp = 640        # temperature of the lamp on every stair cell (40 C)
+
+[thaw]
+party_percent = 25     # thawing a frozen party costs a quarter of the base torch (30 of 120)
+block_percent = 5      # a door or an ice block (6 of 120)
+
+[haul]                 # the most fuel caches a party can carry
+volunteers_fuel_caches = 2
+villagers_fuel_caches = 0   # 0 means no cap
+
+[light]                # light sources in the rules, 0 to 15; 0 turns a source off
+brazier = 5            # every `*` heat source is also a brazier that lights its tile
+lamp = 4               # every stair cell
+boiler = 4             # the boiler, until the party steps on the trigger `^`
+sky = 2                # every open-sky tile `,`
+furnace = 6            # the settlement's furnace tile while fuel is above 0
+ember = 2              # the furnace tile at zero fuel; at most `furnace`
+# Starting values, not yet tuned by eye in the 3D view. The torch's light is in its own section.
+
+[restock]
+caches_total = 13      # fuel caches in the ruin; the validator counts the `F` tiles against this
+fuel_caches = 4        # caches that refill per descent
+enemy_spots_percent = 40  # share of emptied enemy spots that refill, rounded up
+fuel_per_cache = 10    # units of fuel in one cache
+exclusion = 6          # nothing refills within this many tiles (Chebyshev, same floor) of a stair or a frozen party
+
+[villagers]
+start = 7              # at least 4: a frozen party of three never leaves zero workers
+keep_home = 2          # a villager party leaves only while this many stay home
+
+# The settlement. Fuel is counted in thousandths of a unit; the keys marked "units" are in whole
+# units. Values marked "model" are starting values from a rough model of the economy. Percent keys
+# are whole-number percents.
+
+[surface]
+ticks_per_hour = 10    # a surface tick is 6 surface minutes
+real_ms_per_tick = 800 # 8 real seconds a surface hour; used only to run the settlement on screen
+away_hours = 27        # a descent counts as a flat 27 surface hours away
+sim_ticks_per_tick = 16  # sim ticks for each surface tick (1 to 64)
+furnace_full = 640     # the furnace tile's temperature while it burns (40 C)
+furnace_ember = 0      # its temperature at zero fuel (0 C)
+ring_on = -160         # a cell is warm when it is above this (-10 C)
+ring_off = -176        # a warm cell stays warm while it is above this (-11 C); at most ring_on
+vent_gap = 18          # tiles (Chebyshev): a vent closer than this to the furnace is a map error
+max_fast_forward = 4000  # ticks: the most one fast-forward command may run
+
+[fuel]
+unit = 1000            # thousandths in one unit
+start = 12             # units; the real rules start with 200
+burn_per_hour = 2500   # 2.5 units an hour, in thousandths
+cap = 600              # units
+low = 40               # units: a FuelLow event is sent when fuel falls to this; it changes no rule
+
+[job woodcutter]
+sites = 3
+yield_per_tick = 43    # model: 17 units per 40 hours is 42.5 a tick in thousandths, rounded
+
+[job stoker]
+sites = 2
+burn_cut_percent = 8   # model: each working stoker cuts the furnace's burn by this
+
+[job torchmaker]
+sites = 1
+torch_percent = 10     # model: each working torchmaker adds this to a villager party's torch
+
+[job tender]
+sites = 1
+warmth_bonus = 1       # added to each villager's warmth at departure while the tender works
+
+[order]                # the default priority, slot 1 first; each job as many times as it has sites
+slot1 = stoker
+slot2 = woodcutter
+slot3 = woodcutter
+slot4 = woodcutter
+slot5 = torchmaker
+slot6 = tender
+slot7 = stoker
+
+[upgrade lantern]
+relics = 1             # the real price is 5; the test ruin holds one relic, so a replay can buy the lantern
+torch_percent = 25
+
+[first]                # opening times in surface ticks of 0.8 seconds, then the first descent
+unlock_stoker = 188    # 2:30
+unlock_torchmaker = 300  # 4:00
+party_panel = 412      # 5:30
+first_descent = 450    # 6:00
+torch_percent = 200    # a doubled torch
+floor_limit = 1        # floor 1 only
+enemy_spots = 1        # one Husk: the first spot of floor 1
+
+[party villagers]
+guard = 6
+scout = 4
+torchbearer = 4
+strike = 3             # damage of a blow while the Guard stands
+bare_strike = 1        # damage while the Guard is down
+
+[party volunteers]
+guard = 3
+scout = 3
+torchbearer = 3
+strike = 2
+bare_strike = 1
+
+[enemy husk]
+glyph = h
+hp = 4
+damage = 1
+period = 1             # acts every Nth step
+notice = 5
+chase = 12             # the longest walk it will follow
+warmth = 480
+strikes = front
+range = 0              # tiles a shot reaches; 0 is melee, a hit from the next tile only
+aim = 0                # steps spent aiming before a shot (a ranged kind only)
+
+[enemy spitter]
+glyph = p
+hp = 3
+damage = 2
+period = 1
+notice = 6
+chase = 10
+warmth = 520
+strikes = front
+range = 5              # Chebyshev, like noticing; a wall on the line stops the shot
+aim = 1                # one step of warning: aim, then fire
+
+[enemy shade]
+glyph = s
+hp = 4
+damage = 1
+period = 1
+notice = 3
+chase = 10
+warmth = -320
+strikes = back
+range = 0
+aim = 0

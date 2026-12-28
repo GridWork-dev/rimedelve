@@ -1,0 +1,24 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+extraction-empty-en | Extraction | empty | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells d8786f79802da8ff
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                     + climb out -------------------------+                     
+                     |you are at the entrance             |                     
+                     |nothing in hand                     |                     
+                     |                                    |                     
+                     |> stay                              |                     
+                     |  climb out                         |                     
+                     |up/down move  enter choose  esc back|                     
+                     +------------------------------------+

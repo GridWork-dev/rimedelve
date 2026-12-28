@@ -1,0 +1,25 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+extraction-away-en | Extraction | away | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells 376a4da5eacc8a52
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                     + climb out -------------------------+                     
+                     |steps home 14                       |                     
+                     |fuel caches in hand 1               |                     
+                     |relics in hand 0                    |                     
+                     |climb at the entrance only          |                     
+                     |                                    |                     
+                     |> stay                              |                     
+                     |  climb out                         |                     
+                     |up/down move  enter choose  esc back|                     
+                     +------------------------------------+

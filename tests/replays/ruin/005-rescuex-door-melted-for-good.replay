@@ -1,0 +1,25 @@
+rimedelve-replay 2
+ruin rescuex
+rules assets/data/rules.txt
+ruin-hash 0xc88316e2043d86fb
+rules-hash 0x1e897939f8affc08
+campaign-start 0xd04389efd6b3735f
+descent party=villagers options=default
+keys cddddddddd
+check 10 state=0x5a054a4d1212a730
+keys ddddddcfqa
+check 20 state=0xe542410a8508dc9d
+keys aaaaaaaaaa
+check 30 state=0x76a6fbd7fd61ee9d
+keys aaaqu
+end outcome=Extracted tick=396 state=0xee77eb88d9c4027b campaign=0x60529657a9da4938
+descent party=volunteers options=default
+keys cddddddddd
+check 10 state=0x4e78de8f313e8f2a
+keys ddddddcdaq
+check 20 state=0xdad68ccb89692711
+keys aaaaaaaaaa
+check 30 state=0xf31ca0f7b2f19700
+keys aaaaqu
+end outcome=Extracted tick=400 state=0xc672eeafc31c0152 campaign=0x58a6f0538338753e
+campaign state=0x58a6f0538338753e

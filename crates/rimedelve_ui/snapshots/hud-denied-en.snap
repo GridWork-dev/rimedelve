@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-denied-en | Hud | denied | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells 7df15c7631c2d184
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+torch 12  tick 7  hash 0123456789abcdef                                         
+Guard 12/12  Scout 9/9  Torchbearer 9/9  home 7/7  steps 5                      
+no thermal sight: no Scout | climb at the entrance only                         
+[menu] [log] [thermal]

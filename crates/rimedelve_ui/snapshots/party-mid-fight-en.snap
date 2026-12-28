@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+party-mid-fight-en | Party | mid-fight | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells 6a86d62ef0285ebb
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
++ party -----------------------------------------------------------------------+
+|torch 17                                                                      |
+|Guard 5/12 ###.....                                                           |
+|Scout 9/9 ########                                                            |
+|Torchbearer 2/9 ##......                                                      |
+|home 7/7                                                                      |
+|7 workers at home                                                             |
++------------------------------------------------------------------------------+

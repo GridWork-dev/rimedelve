@@ -1,0 +1,6 @@
+rimedelve-trace 2
+descent 1 party=volunteers
+0 tick=256 state=0x79bfc0219c4fb55e sim=90e8e983 party=b7427143 torch=bd7df8e2 thermal=29620a93 members=91076238 seen=9219ad2b outcome=29620a93 contacts=4fd0bfc1 enemy.0.k0=2cc036ee # pos=2,2,0 N torch=120 warmth=3,3,3 thermal=off Ongoing contacts=0 enemies=[0@27,4:4]
+1 tick=260 state=0xd0ba72e86a5c3132 sim=a940d864 party=2ec3bd68 torch=bda62825 thermal=29620a93 members=91076238 seen=fb09d5be outcome=29620a93 contacts=4fd0bfc1 enemy.0.k0=2cc036ee # pos=3,2,0 E torch=119 warmth=3,3,3 thermal=off Ongoing contacts=0 enemies=[0@27,4:4]
+2 tick=264 state=0x2fb93c4f0b080d04 sim=8631fc9f party=2ec3bd68 torch=bdbe9d4c thermal=29620a93 members=91076238 seen=fb09d5be outcome=29620a60 contacts=4fd0bfc1 enemy.0.k0=2cc036ee # pos=3,2,0 E torch=118 warmth=3,3,3 thermal=off Extracted contacts=0 enemies=[0@27,4:4]
+campaign 0x2deb9c20a2ee81e4

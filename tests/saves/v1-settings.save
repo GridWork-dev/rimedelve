@@ -1,0 +1,18 @@
+rimedelve-save 1
+kind settings
+meta game=- saved-at=- play-ticks=0 write-counter=1
+block settings v1 check=0xbb54f5492ebe956f
+  digests audio=0x1f7db2ec30b3dfb9 keys=0x6d1715e2b1bbd2de ui=0x3e29068bcb1466ea
+  section audio v1
+    volume ambient 10
+    volume master 7
+    volume sfx 10
+    volume ui 10
+    mute no
+  section keys v1
+    bind move-north KeyW,ArrowUp
+    bind thaw KeyF
+  section ui v1
+    scale auto
+    locale en
+end block

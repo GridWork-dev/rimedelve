@@ -1,0 +1,10 @@
+rimedelve-replay 1
+level proving
+rules assets/data/rules.txt
+party villagers
+level-hash 0x60efb7eb1eaf8f60
+rules-hash 0x1e897939f8affc08
+keys s.........
+check 10 state=0x4c969381a5650d70
+keys ......
+end outcome=Frozen tick=64 state=0x5f195b6b990c6b2b

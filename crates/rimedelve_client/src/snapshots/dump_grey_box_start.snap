@@ -1,0 +1,75 @@
+---
+source: crates/rimedelve_client/src/cli.rs
+expression: "dump_with(Args { level: Some(\"grey-box\".into()), ..Args::default() })"
+---
+
+
+
+
+          ######
+         ........
+        ..........
+       #.........                                                 .
+       #........                                                 ...
+       #..^.....                                                .....
+       #.......                                                .......
+       #......                                                .........
+        .....                                                  .......
+         ###                                                    .####
+
+
+
+
+
+
+
+
+
+
+
+
+
+ui 106x40 scale 1 locale en
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+torch 120  tick 0  hash 3258c7fb501cd95e
+Guard 6/6  Scout 4/4  Torchbearer 4/4  home 4/7  steps 59
+
+[menu] [log] [thermal]
+ui_cells a49ea05060c39aea
+state e0bb791a73a53f23
+hash 3258c7fb501cd95e

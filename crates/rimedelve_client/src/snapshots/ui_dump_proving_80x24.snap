@@ -1,0 +1,52 @@
+---
+source: crates/rimedelve_client/src/cli.rs
+expression: "dump_with(Args\n{\n    level: Some(\"proving\".into()), script: Some(\"sssdd.t\".into()), ui: true,\n    view: Some((80, 24)), cell: Some(CellSize { w: 6, h: 12 }),\n    ..Args::default()\n})"
+---
+
+
+
+
+                       #
+                      ...
+                     .....
+                    #......
+                    #.......
+                    #........
+                    #........                     .
+                    #........                    ...
+                    #..>.....                   .....
+                    #.......                   .......
+                    #......                   .........
+                     #####                     #######
+
+
+
+
+ui 80x24 scale 1 locale en
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+torch 112  tick 24  hash fbf1fe71f2d5c36d  THERMAL
+Guard 6/6  Scout 4/4  Torchbearer 2/4  home 4/7  steps 35
+
+[menu] [log] [thermal]
+ui_cells da47eee2b574967b
+state f93bce310c22eac0
+hash fbf1fe71f2d5c36d

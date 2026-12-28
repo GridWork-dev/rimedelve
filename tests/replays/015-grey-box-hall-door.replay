@@ -1,0 +1,14 @@
+rimedelve-replay 1
+level grey-box
+rules assets/data/rules.txt
+party villagers
+level-hash 0xdbad5eeb55a25e8b
+rules-hash 0x1e897939f8affc08
+keys eeeeddcccd
+check 10 state=0xbdae00749203ddda
+keys ddee.ddeee
+check 20 state=0xe4e1b47282ae4526
+keys ddccccc.zz
+check 30 state=0xea75e2a2006671a0
+keys ddd
+end outcome=Ongoing tick=132 state=0x7b1879a769834004

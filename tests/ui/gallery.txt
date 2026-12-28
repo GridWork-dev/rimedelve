@@ -1,0 +1,62 @@
+# The fixture gallery: name | panel | fixture | locale | window (logical pixels). Locales: en
+# (shipped), pw (the generated pseudo-wide locale), xx (the test-only CJK locale). Each entry has a
+# text snapshot in crates/rimedelve_ui/snapshots/, checked by the gallery tests.
+log-quiet-en        | log     | quiet      | en | 1280x800
+log-fight-en        | log     | fight      | en | 1280x800
+log-fight-narrow-en | log     | fight      | en | 960x576
+log-long-name-en    | log     | long-name  | en | 960x576
+party-start-en      | party   | start      | en | 1280x800
+party-mid-fight-en  | party   | mid-fight  | en | 960x576
+party-torch-out-en  | party   | torch-out  | en | 960x576
+party-three-down-en | party   | three-down | en | 960x576
+sampler-fight-en    | sampler | fight      | en | 1280x800
+log-fight-pw        | log     | fight      | pw | 1280x800
+log-fight-narrow-pw | log     | fight      | pw | 960x576
+log-long-name-pw    | log     | long-name  | pw | 960x576
+party-mid-fight-pw  | party   | mid-fight  | pw | 960x576
+sampler-fight-pw    | sampler | fight      | pw | 1280x800
+log-fight-xx        | log     | fight      | xx | 1280x800
+log-long-name-xx    | log     | long-name  | xx | 960x576
+party-mid-fight-xx  | party   | mid-fight  | xx | 960x576
+sampler-fight-xx    | sampler | fight      | xx | 960x576
+# The docked HUD: four rows at the bottom of the grid.
+hud-start-en        | hud     | start      | en | 1280x800
+hud-fight-en        | hud     | fight      | en | 1280x800
+hud-fight-narrow-en | hud     | fight      | en | 960x576
+hud-torch-out-en    | hud     | torch-out  | en | 960x576
+hud-frozen-en       | hud     | frozen     | en | 960x576
+hud-denied-en       | hud     | denied     | en | 960x576
+hud-fight-pw        | hud     | fight      | pw | 1280x800
+hud-fight-narrow-pw | hud     | fight      | pw | 960x576
+hud-frozen-pw       | hud     | frozen     | pw | 960x576
+hud-fight-xx        | hud     | fight      | xx | 960x576
+hud-frozen-xx       | hud     | frozen     | xx | 960x576
+# The ruin descent: the HUD's thaw line, frozen-party count and world messages, the extraction
+# panel and the rescue prompt.
+hud-thaw-door-en        | hud        | thaw-door    | en | 960x576
+hud-thaw-ice-block-en   | hud        | thaw-ice-block | en | 960x576
+hud-thaw-party-en       | hud        | thaw-party   | en | 960x576
+hud-thaw-denied-en      | hud        | thaw-denied  | en | 960x576
+hud-thaw-nothing-en     | hud        | thaw-nothing | en | 960x576
+hud-at-entrance-en      | hud        | at-entrance  | en | 960x576
+hud-ruin-world-en       | hud        | ruin-world   | en | 960x576
+hud-ruin-busy-en        | hud        | ruin-busy    | en | 960x576
+hud-ruin-busy-wide-en   | hud        | ruin-busy    | en | 1280x800
+hud-thaw-party-pw       | hud        | thaw-party   | pw | 1280x800
+hud-ruin-busy-pw        | hud        | ruin-busy    | pw | 1280x800
+hud-ruin-busy-xx        | hud        | ruin-busy    | xx | 960x576
+extraction-at-entrance-en | extraction | at-entrance | en | 960x576
+extraction-empty-en     | extraction | empty        | en | 960x576
+extraction-away-en      | extraction | away         | en | 960x576
+extraction-no-way-en    | extraction | no-way       | en | 960x576
+extraction-at-entrance-pw | extraction | at-entrance | pw | 1280x800
+extraction-away-pw      | extraction | away         | pw | 960x576
+extraction-at-entrance-xx | extraction | at-entrance | xx | 960x576
+rescue-affordable-en    | rescue     | affordable   | en | 960x576
+rescue-short-en         | rescue     | short        | en | 960x576
+rescue-first-en         | rescue     | first        | en | 960x576
+rescue-no-campaign-en   | rescue     | no-campaign  | en | 960x576
+rescue-affordable-pw    | rescue     | affordable   | pw | 1280x800
+rescue-short-pw         | rescue     | short        | pw | 960x576
+rescue-affordable-xx    | rescue     | affordable   | xx | 960x576
+menu-descent-en        | menu      | descent      | en | 960x576

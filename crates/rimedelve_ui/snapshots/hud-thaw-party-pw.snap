@@ -1,0 +1,41 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-thaw-party-pw | Hud | thaw-party | pw | 1280x800
+ui 106x33 scale 2 locale pw
+ui_cells 2bce5571833097be
+tofu 0 misses 0
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+ｔｏｒｃｈ　３０  ｔｉｃｋ　０  ｆｒｏｚｅｎ　ｐａｒｔｉｅｓ：　１                                        
+Ｇｕａｒｄ　１２／１２  Ｓｃｏｕｔ　９／９  Ｔｏｒｃｈｂｅａｒｅｒ　９／９  ｈｏｍｅ　７／７              
+ｆ　ｔｈａｗｓ　ｔｈｅ　ｆｒｏｚｅｎ　ｐａｒｔｙ　（３０）                                                
+[ｍｅｎｕ] [ｌｏｇ] [ｔｈｅｒｍａｌ] [ｒｅｓｃｕｅ]

@@ -1,0 +1,22 @@
+rimedelve-replay 2
+ruin ruin
+rules assets/data/rules.txt
+ruin-hash 0x0ea24f21059f5fdf
+rules-hash 0x1e897939f8affc08
+campaign-start 0x790665396aefbfdd
+descent party=villagers options=torch=300,spots=none
+keys dddddddddd
+check 10 state=0x1549cbe0a3ab3683
+keys ddddddaaaa
+check 20 state=0x703f12a5e6536271
+keys aaaaaaaddd
+check 30 state=0x45e562b3ba06143b
+keys dddddddddd
+check 40 state=0x665d39e710bf0214
+keys d.........
+check 50 state=0x3aad7d035ec680c4
+keys ...ddddddd
+check 60 state=0xaf5324013758eda4
+keys ddddeddw
+end outcome=Ongoing tick=528 state=0x8a6d835266d07888 campaign=0x790665396aefbfdd
+campaign state=0x790665396aefbfdd

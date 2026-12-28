@@ -1,0 +1,75 @@
+---
+source: crates/rimedelve_client/src/cli.rs
+expression: "dump_with(Args { level: Some(\"ruin\".into()), ..Args::default() })"
+---
+
+
+                    #####
+                   #~~~~~#
+                   #~~~~~#
+                   #~~~~~#
+                   #~~~~~#
+                    ##.##
+                     #.##
+                    .....#            .
+                   #.....#           ..#
+                   #.....##         .....
+                   #.E^....~       .......
+                   #.....##         .....
+                   #.....#           ..#
+                    .....             .
+                     #.#
+                      ~
+
+
+
+
+
+
+
+
+
+ui 106x40 scale 1 locale en
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+torch 120  tick 256  hash c8ea73376b32c021
+Guard 6/6  Scout 4/4  Torchbearer 4/4  home 4/7  steps 1
+
+[menu] [log] [thermal]
+ui_cells a9e3dfd2abb3de23
+state e39084598d45d6ce
+hash c8ea73376b32c021

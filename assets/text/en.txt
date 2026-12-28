@@ -1,0 +1,192 @@
+# English, the only language that ships. crates/rimedelve_ui/src/text.rs describes the format. This
+# file is built into the program; any other language is a set of files beside it.
+@locale en
+@name English
+@font fusion-pixel-12-latin
+@plural one-other
+@wrap words
+
+# Names. A role or an enemy is named by its key so a locale can say it its own way.
+role.guard = Guard
+role.scout = Scout
+role.torchbearer = Torchbearer
+enemy.husk = husk
+enemy.spitter = spitter
+enemy.shade = shade
+enemy.unknown = enemy
+role.guard.short = G
+role.scout.short = S
+role.torchbearer.short = T
+
+# What the last action did, one line per event. A test holds these equal to the words in panel.rs of
+# rimedelve_render.
+msg.attacked = you hit {kind:key} -{damage} ({left} left)
+msg.attacked.short = hit {kind:key} -{damage}
+msg.enemy_died = {kind:key} dies
+msg.enemy_noticed = {kind:key} notices you
+msg.enemy_aimed = {kind:key} aims at you
+msg.aim_broken = {kind:key} loses its aim
+msg.party_hit_enemy = {kind:key} hits {member:key} -{damage}
+msg.party_hit_shot = {kind:key} spits at {member:key} -{damage}
+msg.party_hit_cold = cold bites {member:key} -{damage}
+msg.member_down = {member:key} is down
+msg.torch_out = the torch is out
+msg.climbed_out = climbed out
+msg.party_freezes = the party freezes
+msg.thermal_denied_torch = no thermal sight: torch out
+msg.thermal_denied_scout = no thermal sight: no Scout
+msg.climb_denied = climb at the entrance only
+
+# The status rows of the HUD.
+hud.torch = torch {n}
+hud.tick = tick {n}
+hud.hash = hash {hash}
+hud.flag.thermal = THERMAL
+hud.flag.volunteers = VOLUNTEERS
+hud.flag.extracted = EXTRACTED
+hud.flag.frozen = FROZEN
+hud.steps = steps {n}
+hud.steps.none = steps -
+hud.member.compact = {role:key}{warmth}
+hud.button.menu = menu
+hud.button.log = log
+hud.button.thermal = thermal
+hud.home = home {n}/{total}
+hud.home.short = {n}/{total}
+hud.member = {role:key} {warmth}/{max}
+hud.member.down = {role:key} down
+count.workers[one] = {n} worker at home
+count.workers[other] = {n} workers at home
+
+# The ruin: the thaw line and its denials, the messages about the world, the number of frozen
+# parties, the panel for climbing out and the rescue prompt.
+thaw.door = door
+thaw.ice_block = ice block
+thaw.party = frozen party
+item.fuel_cache = fuel cache
+item.relic = relic
+msg.thaw_hint = {key} thaws the {what:key} ({price})
+msg.thaw_denied_torch = not enough torch to thaw ({price} needed)
+msg.thaw_denied_nothing = nothing to thaw in sight
+msg.stairs = stairs to floor {floor}
+msg.door_sealed = a door seals
+msg.door_melted = the door melts
+msg.water_froze = water freezes
+msg.water_thawed = ice melts
+msg.ice_block_melted = the ice block melts
+msg.party_thawed = the frozen party thaws: home when you climb out
+msg.boiler_cut = the boiler is cut
+msg.picked_up = you take a {item:key}
+msg.haul_full = you cannot carry another {item:key}
+msg.recovered[one] = {n} thawed worker comes home
+msg.recovered[other] = {n} thawed workers come home
+hud.frozen = frozen parties: {n}
+hud.button.climb = climb
+hud.button.thaw = thaw
+hud.button.rescue = rescue
+extraction.title = climb out
+extraction.steps = steps home {n}
+extraction.at_entrance = you are at the entrance
+extraction.no_way = no way home from here
+extraction.fuel = fuel caches in hand {n}
+extraction.relics = relics in hand {n}
+extraction.empty = nothing in hand
+extraction.climb = climb out
+extraction.stay = stay
+rescue.title = frozen party
+rescue.found = a frozen party is within reach
+rescue.price = thawing costs {price} torch, you have {torch}
+rescue.skip_free = skipping costs nothing now
+rescue.cost.workers[one] = {n} worker stays off the jobs
+rescue.cost.workers[other] = {n} workers stay off the jobs
+rescue.cost.descents[one] = frozen for {n} descent
+rescue.cost.descents[other] = frozen for {n} descents
+rescue.skip = skip
+rescue.thaw = thaw ({price})
+
+# Panel titles.
+panel.party = party
+panel.log = messages
+
+# Modals: the pause menu, the quit prompt and the scroll-back.
+menu.title = Rimedelve
+menu.resume = resume
+menu.quit = quit
+prompt.quit.title = quit
+prompt.quit.body = leave the game now?
+prompt.yes = yes
+prompt.no = no
+log.empty = nothing has happened yet
+hint.list = up/down move  enter choose  esc back
+
+# The settings panel, the key panel and the key conflict prompt.
+menu.settings = settings
+settings.title = settings
+settings.textsize.auto = text size auto
+settings.textsize.fixed = text size {n}
+settings.keys = keys
+settings.back = back
+keys.title = keys
+keys.row = {action:key}: {keys}
+keys.row.capture = {action:key}: press a key
+keys.reset = reset all keys
+keys.back = back
+keys.action.move_up = move up
+keys.action.move_up_right = move up and right
+keys.action.move_right = move right
+keys.action.move_down_right = move down and right
+keys.action.move_down = move down
+keys.action.move_down_left = move down and left
+keys.action.move_left = move left
+keys.action.move_up_left = move up and left
+keys.action.wait = wait
+keys.action.thermal = thermal sight
+keys.action.climb = climb out
+keys.action.thaw = thaw
+keys.action.zoom_in = zoom in
+keys.action.zoom_out = zoom out
+keys.action.open_menu = menu
+keycap.space = space
+keycap.up = up
+keycap.down = down
+keycap.left = left
+keycap.right = right
+keycap.esc = esc
+keycap.enter = enter
+keycap.tab = tab
+keycap.backspace = backspace
+keycap.delete = delete
+keycap.insert = insert
+keycap.home = home
+keycap.end = end
+keycap.pageup = page up
+keycap.pagedown = page down
+keycap.numpad = num {key}
+conflict.title = key in use
+conflict.body = {key} already does {action:key}. Swap the two keys?
+conflict.body.fixed = {key} already does {action:key}, and that would be left with no key.
+conflict.swap = swap
+conflict.keep = keep
+
+# The page's words about the browser. The text that must show before the wasm has loaded is a
+# literal in web/index.html and web/shell.js; everything after is here.
+page.headline = WebGPU is required
+page.support = Rimedelve draws its world with WebGPU, so it needs a current Chrome or Edge on a desktop computer. Firefox and Safari may work but are not tested. Phones and tablets are not supported.
+page.touch = Rimedelve is played with a keyboard and a mouse. Phones and tablets are not supported.
+page.start_failed = The page could not start.
+page.crashed = The game stopped because of an error.
+page.gpu_timeout = The graphics device did not answer. Reload the page, or try a current Chrome or Edge.
+page.reason.insecure_context = This page was not opened over a secure connection, so the browser hides WebGPU from it.
+page.reason.no_webgpu = This browser does not offer WebGPU.
+page.reason.no_adapter = This browser offers WebGPU but found no graphics adapter to use.
+page.reason.software_adapter = This browser is drawing with software graphics, which cannot show the game.
+page.reason.canvas_invalid = The browser could not draw to the page.
+page.reason.device_lost = The graphics device was lost.
+page.reason.out_of_memory = The graphics card ran out of memory.
+page.advice.insecure_context = Open the game over a secure HTTPS connection.
+page.advice.no_webgpu = Open the page in a current Chrome or Edge on a desktop computer.
+page.advice.no_adapter = Open the page in a current Chrome or Edge on a desktop computer.
+page.advice.software_adapter = Open the page in a current Chrome or Edge on a desktop computer.
+page.advice.canvas_invalid = Reload the page. If it happens again, try a current Chrome or Edge.
+page.advice.device_lost = Reload the page. If it happens again, update your graphics driver.
+page.advice.out_of_memory = Close other tabs and programs that use the graphics card, then reload the page.

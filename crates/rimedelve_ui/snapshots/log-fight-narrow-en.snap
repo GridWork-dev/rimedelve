@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+log-fight-narrow-en | Log | fight | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells d74449742fa13ee5
+tofu 0 misses 0
++ messages --------------------------------------------------------------------+
+|you hit husk -2 (3 left)                                                      |
+|spitter notices you                                                           |
+|husk hits Guard -3                                                            |
+|Scout is down                                                                 |
+|the torch is out                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
++------------------------------------------------------------------------------+

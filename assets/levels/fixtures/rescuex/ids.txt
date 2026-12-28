@@ -1,0 +1,5 @@
+door 0 floor-1 20 4
+cache 0 floor-1 23 4
+cache 1 floor-2 16 6
+relic 0 floor-2 16 2
+spot 0 floor-1 27 4

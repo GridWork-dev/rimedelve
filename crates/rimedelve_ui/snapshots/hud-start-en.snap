@@ -1,0 +1,41 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-start-en | Hud | start | en | 1280x800
+ui 106x33 scale 2 locale en
+ui_cells 8200281a81ac167e
+tofu 0 misses 0
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+torch 30  tick 0  hash 0123456789abcdef                                                                   
+Guard 12/12  Scout 9/9  Torchbearer 9/9  home 7/7  steps 5                                                
+                                                                                                          
+[menu] [log] [thermal]

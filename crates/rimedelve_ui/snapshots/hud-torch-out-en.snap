@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-torch-out-en | Hud | torch-out | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells 5c2eed15094b5557
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+torch 0  tick 90  hash 0123456789abcdef                                         
+Guard 8/12  Scout 6/9  Torchbearer 4/9  home 6/7  steps -                       
+the torch is out                                                                
+[menu] [log] [thermal]

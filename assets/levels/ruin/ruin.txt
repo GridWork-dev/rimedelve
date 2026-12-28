@@ -1,0 +1,26 @@
+# The ruin of the game: three floors of 44 x 26 cells with 28 rooms (as the validator counts them),
+# 13 fuel caches (F), 10 relics (R), 17 enemy spots, 5 doors, 3 ice blocks and the flood hall. The
+# lines below name each floor, `floor N NAME FILE` with N counted from 1, and the file with the ids
+# of all doors, caches and other features.
+#
+# Floor 1, the Landing: the entrance E and the party's start in the first hall, a brazier and a sky
+#   yard above it, the way east to the stair hall (`>` at 20,12), a store to the south, a cistern
+#   with a channel of ice, a barracks, a chapel behind a door (the first descent's one Husk stands
+#   just behind that door: spot 0, the first spot of floor 1 in reading order; see `[first]` in
+#   rules.txt), a vault behind an ice block and an annex behind a door.
+# Floor 2, the Cisterns: the stair up (`<` at 20,12), the hall of the way down (`>` at 9,12), a west
+#   cell, two north rooms (one behind a door), a flooded gallery, a room behind an ice block and an
+#   east wing behind a door. A cold vent (`V`) in the neck of the gallery, and one in the neck of
+#   the cistern on floor 1, keep their ice frozen. The tests check this for torches of 360 and 720.
+# Floor 3, the Boiler Vault: the landing hall, a dark den and a south hall, an antechamber with the
+#   trigger `^`, two rooms (one behind a door, one behind an ice block), and the flood hall: a
+#   boiler `&` whose heat keeps a narrow channel of water liquid until the trigger cuts it. The
+#   water then freezes within 20 steps (the validator checks this), and the vault beyond it (two
+#   relics, a cache) opens.
+#
+# After an edit, run `rimedelve_tools validate-ruin assets/levels/ruin/ruin.txt`. To check the ids,
+# run `rimedelve_tools assign-ids assets/levels/ruin/ruin.txt --check`.
+floor 1 floor-1 floor-1.txt
+floor 2 floor-2 floor-2.txt
+floor 3 floor-3 floor-3.txt
+ids ids.txt

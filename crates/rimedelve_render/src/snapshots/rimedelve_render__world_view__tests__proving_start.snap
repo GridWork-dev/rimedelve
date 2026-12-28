@@ -1,0 +1,35 @@
+---
+source: crates/rimedelve_render/src/world_view.rs
+expression: "frame_snapshot(&proving_after(\"\"))"
+---
+
+
+
+
+
+
+
+                       #
+                      ...
+                     .....
+                    #......
+                    #.......
+                    #..^.....
+                    #.......                      .
+                    #......                      ...
+                     .....                      .....
+                      ...                      .......
+                       .                      .........
+                                               #######
+
+
+
+
+
+
+
+
+torch 120  tick 0  hash 6fe4fc06214ab0a0
+Guard 6/6  Scout 4/4  Torchbearer 4/4  home 4/7  steps 35
+
+hash 6fe4fc06214ab0a0

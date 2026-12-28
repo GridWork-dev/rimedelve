@@ -1,0 +1,4 @@
+# Break between any two characters; closing marks never start a line, opening marks never end one.
+mode = cells
+no-start = 、。，．：；！？）」』】》…
+no-end = （「『【《

@@ -1,0 +1,205 @@
+# The glyphs that each material may show in the 3D view. crates/rimedelve_assets/src/vocab.rs
+# describes the format.
+# The game draws its levels and figures with the first five materials; the tests draw the others.
+# Stone, rubble, ice, fire and snow-lit choose their glyph from the lit picture, the rest from the
+# unlit colour. The two kinds of snow differ in nothing else, so that they can be compared.
+# A material's id is its position here plus one, and id 0 means no material. The order must match
+# rimedelve_render::scene::materials, so add a new material at the end of both.
+# Glyph ids are ASCII codes, and 128 is the middle dot. The eight levels go from the darkest colour
+# of the material to the lightest, with more ink at the higher levels.
+# lo, hi and calm are in thousandths. The levels share the brightness range from lo to hi. A higher
+# calm asks for more contrast inside a cell before a glyph is fitted to its shape.
+
+glyphs 0
+
+[material floor]
+source = fixed
+level0 = 32
+level1 = 46
+level2 = 46 44
+level3 = 46 58
+level4 = 58 44
+level5 = 58 59
+level6 = 59 43
+level7 = 43
+lo = 40
+hi = 700
+
+[material wall]
+source = fixed
+level0 = 46
+level1 = 58
+level2 = 45 58
+level3 = 61 43
+level4 = 120 61
+level5 = 35 120
+level6 = 37 35
+level7 = 64 37
+lines = 124 45 95 39 47 92
+lo = 40
+hi = 600
+
+[material exit]
+source = fixed
+level0 = 69
+level1 = 69
+level2 = 69
+level3 = 69
+level4 = 69
+level5 = 69
+level6 = 69
+level7 = 69
+
+[material party]
+source = fixed
+level0 = 64
+level1 = 64
+level2 = 64
+level3 = 64
+level4 = 64
+level5 = 64
+level6 = 64
+level7 = 64
+
+[material enemy]
+source = fixed
+level0 = 120
+level1 = 120
+level2 = 120
+level3 = 120
+level4 = 120
+level5 = 120
+level6 = 120
+level7 = 120
+[material stone]
+source = lit-shape
+level0 = 32                 # blank
+level1 = 46 39              # . '
+level2 = 58 94              # : ^
+level3 = 47 92              # / \
+level4 = 91 93              # [ ]
+level5 = 35 37              # # %
+level6 = 37 38              # % &
+level7 = 38 66 64           # & B @
+lines = 124 45 95 47 92 39  # | - _ / \ '
+
+[material rubble]
+source = lit-shape
+level0 = 32                 # blank
+level1 = 46 39              # . '
+level2 = 58 94              # : ^
+level3 = 63 47              # ? /
+level4 = 99 111             # c o
+level5 = 111 48             # o 0
+level6 = 48 37              # 0 %
+level7 = 37 38              # % &
+lines = 47 92 95            # / \ _
+
+[material ice]
+source = lit-shape
+level0 = 32                 # blank
+level1 = 46 39              # . '
+level2 = 94 45              # ^ -
+level3 = 60 62              # < >
+level4 = 47 92              # / \
+level5 = 120 42             # x *
+level6 = 88 90              # X Z
+level7 = 88 90              # X Z
+lines = 47 92 45 124        # / \ - |
+
+[material fire]
+source = lit-shape
+level0 = 32                 # blank
+level1 = 46 39              # . '
+level2 = 59 94              # ; ^
+level3 = 94                 # ^
+level4 = 94 42              # ^ *
+level5 = 42 89              # * Y
+level6 = 42 38              # * &
+level7 = 37 64              # % @
+lines = 94 42 124           # ^ * |
+
+[material snow-lit]
+source = lit-shape
+calm = 800
+level0 = 32                 # blank
+level1 = 32 46              # blank .
+level2 = 46 128             # . middle dot
+level3 = 39 96              # ' `
+level4 = 44 39              # , '
+level5 = 58 44              # : ,
+level6 = 59 58              # ; :
+level7 = 59 126             # ; ~
+
+[material snow-fixed]
+source = fixed
+calm = 800
+level0 = 32                 # blank
+level1 = 32 46              # blank .
+level2 = 46 128             # . middle dot
+level3 = 39 96              # ' `
+level4 = 44 39              # , '
+level5 = 58 44              # : ,
+level6 = 59 58              # ; :
+level7 = 59 126             # ; ~
+
+[material paving]
+source = fixed
+calm = 900
+level0 = 32                 # blank
+level1 = 32                 # blank
+level2 = 32                 # blank
+level3 = 32                 # blank
+level4 = 32 46              # blank .
+level5 = 46 128             # . middle dot
+level6 = 46 58              # . :
+level7 = 58 128             # : middle dot
+lines = 95 124              # _ |
+
+[material ground]
+source = fixed
+calm = 800
+level0 = 32                 # blank
+level1 = 46                 # .
+level2 = 46 44              # . ,
+level3 = 44 39              # , '
+level4 = 58 59              # : ;
+level5 = 59 111             # ; o
+level6 = 111 99             # o c
+level7 = 111 79             # o O
+
+[material timber]
+source = fixed
+level0 = 32                 # blank
+level1 = 46 39              # . '
+level2 = 61 44              # = ,
+level3 = 124                # |
+level4 = 108 124            # l |
+level5 = 73 108             # I l
+level6 = 73 72              # I H
+level7 = 72 66              # H B
+lines = 124 95              # | _
+
+[material cloth]
+source = fixed
+level0 = 32                 # blank
+level1 = 46 39              # . '
+level2 = 45                 # -
+level3 = 126                # ~
+level4 = 126 61             # ~ =
+level5 = 61                 # =
+level6 = 61 43              # = +
+level7 = 43 35              # + #
+lines = 126 45 61           # ~ - =
+
+[material iron]
+source = fixed
+level0 = 32                 # blank
+level1 = 46 39              # . '
+level2 = 43                 # +
+level3 = 91 93              # [ ]
+level4 = 91 93              # [ ]
+level5 = 91 93 72           # [ ] H
+level6 = 91 72              # [ H
+level7 = 72 93              # H ]
+lines = 124 45              # | -

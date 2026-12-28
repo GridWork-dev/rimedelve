@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+log-long-name-xx | Log | long-name | xx | 960x576
+ui 80x24 scale 2 locale xx
+ui_cells 5a738fa25edeadc9
+tofu 0 misses 0
++ 消息 ------------------------------------------------------------------------+
+|你击中了Frost-wrapped Husk of the Deepest Hollow -2（剩余11）                 |
+|爬出来了                                                                      |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
+|                                                                              |
++------------------------------------------------------------------------------+

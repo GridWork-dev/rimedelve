@@ -1,0 +1,12 @@
+rimedelve-replay 1
+level scaffold
+rules assets/data/rules.txt
+party villagers
+level-hash 0x1fe42d85312992e4
+rules-hash 0x1e897939f8affc08
+keys sssddddddd
+check 10 state=0x06251e51b1308ab0
+keys dddddddddw
+check 20 state=0x82396f4a12fd6256
+keys wwu
+end outcome=Extracted tick=92 state=0x97796f8ef3de5dbd

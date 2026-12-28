@@ -1,0 +1,24 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+extraction-at-entrance-xx | Extraction | at-entrance | xx | 960x576
+ui 80x24 scale 2 locale xx
+ui_cells a9d1279c1875a493
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                         + 爬出 ----------------------+                         
+                         |在出口                      |                         
+                         |火把 2                      |                         
+                         |目标 1                      |                         
+                         |                            |                         
+                         |> 停                        |                         
+                         |  爬出                      |                         
+                         |上下移动  回车选择  退出返回|                         
+                         +----------------------------+

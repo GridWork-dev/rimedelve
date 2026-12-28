@@ -1,0 +1,21 @@
+rimedelve-replay 2
+ruin rescuex
+rules assets/data/rules.txt
+ruin-hash 0xc88316e2043d86fb
+rules-hash 0x1e897939f8affc08
+campaign-start 0x10b468060ad716fe
+surface assets/levels/settlement.txt
+surface-ids assets/levels/settlement-ids.txt
+surface-hash 0xf089739d5e70ea90
+settlement first
+tick 188 campaign=0xf8f8828e5ebedac6
+tick 112 campaign=0xc5ee9c0297c1d9b8
+tick 112 campaign=0x54fd6124f730bad9
+tick 38 campaign=0xb270d90af766f669
+descent party=villagers options=default
+keys ddddddaaaa
+check 10 state=0x378fc25f742356a0
+keys au
+end outcome=Extracted tick=304 state=0xb8659ea9b19273b8 campaign=0x981d203e49d2d01f
+tick 20 campaign=0x4e4ed9b5de2dcef7
+campaign state=0x4e4ed9b5de2dcef7

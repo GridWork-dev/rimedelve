@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-ruin-busy-xx | Hud | ruin-busy | xx | 960x576
+ui 80x24 scale 2 locale xx
+ui_cells c0468abe33a36cbe
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+火把 30  回合 0  校验 0123456789abcdef  热感  志愿者  冻僵队伍：3               
+卫兵 12/12  斥候 9/9  持火者 9/9  在家 7/7  距离 0 步                           
+f：冻僵队伍（30） | 出口消失了 | 雪冻僵了 | 敌人正在瞄准你                      
+[菜单] [日志] [热感视觉] [爬出] [队伍]

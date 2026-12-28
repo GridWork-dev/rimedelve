@@ -1,0 +1,6 @@
+# RESCUEX, a small ruin of two 30 x 9 floors for the settlement's expeditions and for tests of
+# several descents in a row. Floor 1: the entrance E and the start, a hall with the stair down, and
+# a door to a side room with a cache and a husk. Floor 2: a relic, a cache and the stair up.
+floor 1 floor-1 floor-1.txt
+floor 2 floor-2 floor-2.txt
+ids ids.txt

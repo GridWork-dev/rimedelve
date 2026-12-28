@@ -1,0 +1,24 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+extraction-at-entrance-en | Extraction | at-entrance | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells 228517b7ebaa96a7
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                     + climb out -------------------------+                     
+                     |you are at the entrance             |                     
+                     |fuel caches in hand 2               |                     
+                     |relics in hand 1                    |                     
+                     |                                    |                     
+                     |> stay                              |                     
+                     |  climb out                         |                     
+                     |up/down move  enter choose  esc back|                     
+                     +------------------------------------+

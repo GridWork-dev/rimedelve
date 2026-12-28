@@ -1,0 +1,10 @@
+rimedelve-replay 1
+level scaffold
+rules assets/data/rules.txt
+party villagers
+level-hash 0x1fe42d85312992e4
+hash off
+keys sssddddddd
+keys dddddddddw
+keys wwu
+end outcome=Extracted

@@ -1,0 +1,26 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+rescue-affordable-xx | Rescue | affordable | xx | 960x576
+ui 80x24 scale 2 locale xx
+ui_cells 3d561693972d2184
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                         + 冻僵队伍 ------------------+                         
+                         |冻僵队伍在前                |                         
+                         |火把 30（90）               |                         
+                         |没有任何事                  |                         
+                         |工人 3                      |                         
+                         |2 回                        |                         
+                         |冻僵队伍：1                 |                         
+                         |                            |                         
+                         |> 否                        |                         
+                         |  是（30）                  |                         
+                         |上下移动  回车选择  退出返回|                         
+                         +----------------------------+

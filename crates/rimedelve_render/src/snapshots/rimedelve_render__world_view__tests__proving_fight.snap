@@ -1,0 +1,35 @@
+---
+source: crates/rimedelve_render/src/world_view.rs
+expression: "frame_snapshot(&proving_after(\"d...c\"))"
+---
+
+
+
+
+
+
+
+                       ##
+                      ....
+                     ......
+                    #.......
+                    #........
+                    #...\.....
+                    #....H...                     .
+                    #.......                     ...
+                     ......                     .....
+                      ....                     .......
+                       ..                     .........
+                                               #######
+
+
+
+
+
+
+
+
+torch 114  tick 20  hash cf8cd7177a89231b
+Guard 5/6  Scout 4/4  Torchbearer 4/4  home 4/7  steps 34
+you hit husk -3 (1 left) | husk hits Guard -1
+hash cf8cd7177a89231b

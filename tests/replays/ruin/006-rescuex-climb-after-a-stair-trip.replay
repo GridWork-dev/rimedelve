@@ -1,0 +1,12 @@
+rimedelve-replay 2
+ruin rescuex
+rules assets/data/rules.txt
+ruin-hash 0xc88316e2043d86fb
+rules-hash 0x1e897939f8affc08
+campaign-start 0xd04389efd6b3735f
+descent party=volunteers options=default
+keys ccddddaqqa
+check 10 state=0xcc0584086579f453
+keys au
+end outcome=Extracted tick=304 state=0x6bbbb2e2b5458f6f campaign=0x14e1a8b6b921afdf
+campaign state=0x14e1a8b6b921afdf

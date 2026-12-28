@@ -1,0 +1,41 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-ruin-busy-pw | Hud | ruin-busy | pw | 1280x800
+ui 106x33 scale 2 locale pw
+ui_cells 8fdc6b03a7326e1e
+tofu 0 misses 0
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+                                                                                                          
+ｔｏｒｃｈ　３０  ｔｉｃｋ　０  ＴＨＥＲＭＡＬ  ＶＯＬＵＮＴＥＥＲＳ  ｆｒｏｚｅｎ　ｐａｒｔｉｅｓ：　３  
+Ｇｕａｒｄ　１２／１２  Ｓｃｏｕｔ　９／９  Ｔｏｒｃｈｂｅａｒｅｒ　９／９  ｈｏｍｅ　７／７              
+ｅｎｅｍｙ　ａｉｍｓ　ａｔ　ｙｏｕ | ｆ　ｔｈａｗｓ　ｔｈｅ　ｆｒｏｚｅｎ　ｐａｒｔｙ　（３０） | ｔｈｅ　
+[ｍｅｎｕ] [ｌｏｇ] [ｔｈｅｒｍａｌ] [ｃｌｉｍｂ] [ｒｅｓｃｕｅ]

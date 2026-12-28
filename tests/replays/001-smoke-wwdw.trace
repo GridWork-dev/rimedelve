@@ -1,0 +1,6 @@
+rimedelve-trace 1
+0 tick=0 state=0x978b280cbba75a0d sim=329ff601 party=bb25616b torch=bd7df8e2 thermal=29620a93 members=aa4d0821 seen=bc58f94a outcome=29620a93 contacts=4fd0bfc1 # pos=3,3,0 N torch=120 warmth=6,4,4 thermal=off Ongoing contacts=0 enemies=[]
+1 tick=4 state=0xadac5c09c1cb9a4a sim=93a5d888 party=2ec3a7f6 torch=bda62825 thermal=29620a93 members=aa4d0821 seen=374a65fa outcome=29620a93 contacts=4fd0bfc1 # pos=3,2,0 N torch=119 warmth=6,4,4 thermal=off Ongoing contacts=0 enemies=[]
+2 tick=8 state=0x7c56e9dddd38978a sim=39fb5055 party=cc26df2c torch=bdbe9d4c thermal=29620a93 members=aa4d0821 seen=284f46a1 outcome=29620a93 contacts=4fd0bfc1 # pos=3,1,0 N torch=118 warmth=6,4,4 thermal=off Ongoing contacts=0 enemies=[]
+3 tick=12 state=0xf8b113f06a9b4fbf sim=dc36bc5e party=a47af2fe torch=bda33dd7 thermal=29620a93 members=aa4d0821 seen=284f46a1 outcome=29620a93 contacts=4fd0bfc1 # pos=4,1,0 E torch=117 warmth=6,4,4 thermal=off Ongoing contacts=0 enemies=[]
+4 tick=12 state=0xf8b113f06a9b4fbf sim=dc36bc5e party=a47af2fe torch=bda33dd7 thermal=29620a93 members=aa4d0821 seen=284f46a1 outcome=29620a93 contacts=4fd0bfc1 # pos=4,1,0 E torch=117 warmth=6,4,4 thermal=off Ongoing contacts=0 enemies=[]

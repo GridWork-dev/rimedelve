@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-frozen-en | Hud | frozen | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells affbd0ed16871e3c
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+torch 3  tick 130  hash 0123456789abcdef  VOLUNTEERS  FROZEN                    
+Guard down  Scout down  Torchbearer down  home 1/7  steps -                     
+the party freezes                                                               
+[menu] [log] [thermal]

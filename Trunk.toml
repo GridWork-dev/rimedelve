@@ -1,0 +1,15 @@
+# Build the browser demo with tools/build-web.sh.
+[build]
+target = "web/index.html"
+dist = "dist"
+
+# The wasm-bindgen CLI must match the wasm-bindgen crate (=0.2.130 in Cargo.toml).
+# wasm-opt runs after wasm-bindgen, in release builds only.
+[tools]
+wasm_bindgen = "0.2.130"
+wasm_opt = "version_131"
+
+[serve]
+addresses = ["127.0.0.1"]
+port = 8080
+open = false

@@ -1,0 +1,70 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/rimedelve_sim",
+    "crates/rimedelve_world",
+    "crates/rimedelve_proto",
+    "crates/rimedelve_game",
+    "crates/rimedelve_assets",
+    "crates/rimedelve_render",
+    "crates/rimedelve_client",
+    "crates/rimedelve_tools",
+    "crates/rimedelve_save", # the text format of saved documents, the stores and the settings
+    "crates/rimedelve_ui",
+]
+
+[workspace.package]
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.97.1"
+publish = false
+license = "MIT"
+
+# Each version here is pinned exactly. Cargo.lock also locks the crates that these depend on.
+[workspace.dependencies]
+wgpu = "=30.0.2"
+winit = "=0.30.13"
+hecs = "=0.11.2"
+wasm-bindgen = "=0.2.130"
+pollster = "=1.0.3"
+png = "=0.18.1"
+wasm-bindgen-futures = "=0.4.80"
+js-sys = "=0.3.107"
+web-sys = "=0.3.107"
+console_error_panic_hook = "=0.1.7"
+font8x8 = { version = "=0.3.1", default-features = false, features = ["std"] }
+insta = "=1.49.0"
+naga = { version = "=30.0.2", features = ["wgsl-in"] }
+
+rimedelve_sim = { path = "crates/rimedelve_sim" }
+rimedelve_world = { path = "crates/rimedelve_world" }
+rimedelve_proto = { path = "crates/rimedelve_proto" }
+rimedelve_game = { path = "crates/rimedelve_game" }
+rimedelve_assets = { path = "crates/rimedelve_assets" }
+rimedelve_render = { path = "crates/rimedelve_render" }
+rimedelve_save = { path = "crates/rimedelve_save" } # rimedelve_client reads and writes the settings through it
+rimedelve_ui = { path = "crates/rimedelve_ui" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+# Debugging leftovers and placeholders are errors.
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+
+# The settlement runs 16 ticks of the heat sim over its whole map for each surface tick. That is
+# slow without optimisation, so the sim crate is optimised in the dev profile too. Debug assertions
+# and overflow checks stay on.
+[profile.dev.package.rimedelve_sim]
+opt-level = 3
+
+[profile.web-release]
+inherits = "release"
+opt-level = "z"
+lto = "fat"
+codegen-units = 1

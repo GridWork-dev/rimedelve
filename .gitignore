@@ -1,0 +1,9 @@
+/target/
+/dist/
+*.snap.new
+*.pending-snap
+.pending-snap
+__pycache__/
+/assets/fonts/fusion-pixel-12-latin.pack
+/assets/fonts/world/*.ttf
+/crates/rimedelve_ui/tests/fixtures/cjk-test.pack

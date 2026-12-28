@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+party-three-down-en | Party | three-down | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells 9a29977879513c9d
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
++ party -----------------------------------------------------------------------+
+|torch 3                                                                       |
+|Guard down ........                                                           |
+|Scout down ........                                                           |
+|Torchbearer down ........                                                     |
+|home 1/7                                                                      |
+|1 worker at home                                                              |
++------------------------------------------------------------------------------+

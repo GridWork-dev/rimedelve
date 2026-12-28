@@ -1,0 +1,280 @@
+[
+  {
+    "path": "assets/data/glyphs.txt",
+    "sha256": "b09147c9b29bd2ade1de7629fcde1ea91261f806b57e9c6173906992a12de038",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/data/rules.txt",
+    "sha256": "898ed377b763d33492c0f3327816ff01f31ed69bcbe54df41f25586c2e6461b7",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/fonts/LICENSE-OFL.txt",
+    "sha256": "bc518cf64b8032c07690f33cc270c35c179255a6ac8efa7c165ebae7e8f76a63",
+    "source": "https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10",
+    "license": "OFL-1.1"
+  },
+  {
+    "path": "assets/fonts/LICENSES/ark-pixel-OFL.txt",
+    "sha256": "3ab41567e68e3988ba1ef16dd2644eca95ca5648ea12e7d46e6287fc0bbe5aee",
+    "source": "https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10",
+    "license": "OFL-1.1"
+  },
+  {
+    "path": "assets/fonts/LICENSES/cubic-11-OFL.txt",
+    "sha256": "2b6e5938e5cffa0b9e183bd05f8c363e174e7ebed1a0556e2855fd1707fa2188",
+    "source": "https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10",
+    "license": "OFL-1.1"
+  },
+  {
+    "path": "assets/fonts/LICENSES/galmuri-LICENSE.txt",
+    "sha256": "86a3ee9495f942f0243f18c103da9faca27adb88142613edb8bb852e56c892c1",
+    "source": "https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10",
+    "license": "OFL-1.1"
+  },
+  {
+    "path": "assets/fonts/SOURCES.txt",
+    "sha256": "3995f1ea094b1b0ee1469c9cac012386d843c4a5f1927014375ced6a44046b46",
+    "source": "https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/fonts/fusion-pixel-12-latin.pixels",
+    "sha256": "5849797d2862337c935a69c249bd195b797f3ea6822dae9ddd95bea58168fedc",
+    "source": "https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10",
+    "license": "OFL-1.1"
+  },
+  {
+    "path": "assets/fonts/world/OFL-JetBrainsMono.txt",
+    "sha256": "30f0c136e3c88e422d0791acd97238870f9054a9729bc34cf2ff0d4ed8cac4ad",
+    "source": "https://github.com/JetBrains/JetBrainsMono/releases/tag/v2.304",
+    "license": "OFL-1.1"
+  },
+  {
+    "path": "assets/fonts/world/SOURCES.txt",
+    "sha256": "444f97c7a9f6b96328f4af3cec798de0dec75bda9b72cf84d58fb95f09625629",
+    "source": "https://github.com/JetBrains/JetBrainsMono/releases/tag/v2.304",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/courtyard.txt",
+    "sha256": "8241a7ec958d47a337d2be0fa1abf8270eb507e23324992f34b40f109cc75e3d",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/fixtures/rescuex/floor-1.txt",
+    "sha256": "ac884ddb8f64975ffa4a760231d649b03236ac1b87507d07c5242807e036ba7d",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/fixtures/rescuex/floor-2.txt",
+    "sha256": "f7a8c6a6f233cb8d0f4753e2fc704cbd7a64d18f9fc937233ad3c86030c370ec",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/fixtures/rescuex/ids.txt",
+    "sha256": "324c7c3a002836550c6d4cf87596e1af604d5075739eb8eef55586151be9e760",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/fixtures/rescuex/ruin.txt",
+    "sha256": "91a4af7e70c15df34dae0cee43d8263735028a932f310025593f4c7220cf0067",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/grey-box.txt",
+    "sha256": "8f6e86263c1d6f719de3836f61ff87b8768f8d1933a5784734c31ec8b5467bbf",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/proving.txt",
+    "sha256": "cda668b36aa0d18b6436d63a5ac7c885813a1bc2bd53a811efff71278f57a178",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/ruin/floor-1.txt",
+    "sha256": "dc498ec7262f0a5d6ace733765c936065e2986154a8fcd928c0ef4b69e129dd9",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/ruin/floor-2.txt",
+    "sha256": "ba537216e7e6e50eec41a8ab374c829dff8ab4a191430df78663669e925402a1",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/ruin/floor-3.txt",
+    "sha256": "f9d970c8badfe98da1ccc913424a54a632ef2101209588d47705f74f161e7e91",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/ruin/ids.txt",
+    "sha256": "3b118fff2582f9da9fe5e6d4d22a8669410c4e85e1711295b150e65da7207c66",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/ruin/ruin.txt",
+    "sha256": "721ceba005c7d9dee40c1b599e7c544fcf6fc4f3612cdcf1fa83cb61ddd5ec56",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/scaffold.txt",
+    "sha256": "01529eb9a74ba673de80a517c64b1ce6e5fc2284040fd271240aab8b0fa95cf6",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/scroll-test.txt",
+    "sha256": "e5ab2192c47ade34cf7b475de07cde4a4870acc1bfff8280f2f8f270d7b8771d",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/settlement-ids.txt",
+    "sha256": "9e5a610efa3cc420999dcbf9509abed780a1af9a978c92a03e766ff331e8c4b8",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/levels/settlement.txt",
+    "sha256": "d608d4011d84d61fa4e1aa43e01c1cb829bcda15749409f1b60c14a50815b46a",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/text/en.txt",
+    "sha256": "91b4570c93c899a9fcb97f23e6393b89fa096e65f642ef6a8b4e66413ac85916",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/text/locales.txt",
+    "sha256": "2a22bc0689d86e0397ab56539b85814bc3fb15a797f817adaf97cfffb224c354",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/text/plural-one-other.txt",
+    "sha256": "39cff33762da324dced9ff594574b1855408574f1361b815fc1da4e25706c828",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "assets/text/wrap-words.txt",
+    "sha256": "869086a57082cdec8c3eb9d6a9d95ec866728a2fcc9c2f7264433a637210759f",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/glyph_grid.wgsl",
+    "sha256": "c9b1f2ca21e352e71fb72ca6387f98b574000182eff15469854a977a040fece5",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/scene/clarity.wgsl",
+    "sha256": "aa061006e46333e0fe52f04bc712efc55262672a88588550bef0f3418e2b33a1",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/scene/decide.wgsl",
+    "sha256": "2cacabc4c7c41bec89bf83b7da40126c633e8ee508d30507684a67f91b1d065a",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/scene/final_draw.wgsl",
+    "sha256": "48ddbe67044f6d5c41830ee5ff0aea31d3ecaaed2fb5c180006c48d08df35b99",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/scene/gather.wgsl",
+    "sha256": "338d89e536590283bcf652c6ee57b2419376ea3209362cdf1df8a8c46ef6491c",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/scene/gbuffer.wgsl",
+    "sha256": "d81c547239cb0e282712b8b71842867e46cdac703f34e8033c5c2993cd2dec44",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/scene/light.wgsl",
+    "sha256": "1a5a6bf0d357e4ff010439fd15977e4937a7dc74f5ef6b23c1a42cc7f0e3633f",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/scene/shadow_cube.wgsl",
+    "sha256": "20c685b1df09365eb3265648d6a07e5f32670c4f5f6c5a4e7e48f5782398026b",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/scene/shadow_moon.wgsl",
+    "sha256": "c565a682a77e004bb1ac6d0717e5a89971cfe90b9c6406bac2b2f690556b66b1",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/scene/smooth.wgsl",
+    "sha256": "da456d98c7ab6ee359cff165f7ff7e4361b5229575533a8d2057621fb9f61370",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "crates/rimedelve_render/shaders/ui_pass.wgsl",
+    "sha256": "e1dfce369674088b020ad73bde4778bb7593c37f07019095750540f4de95a7da",
+    "source": "original",
+    "license": "MIT"
+  },
+  {
+    "path": "docs/images/courtyard.png",
+    "sha256": "d65f9a14e87a38886de231f8543614d9146cd65dab63cfa68a3df3e2ec2a1791",
+    "source": "original",
+    "license": "MIT",
+    "reviewedBy": "Claude Opus 5.6, second reader",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "path": "docs/images/hearth.png",
+    "sha256": "88872ce92fd66c6aba80d2f5bd7346c44555780b947217b6bf41b842050795e0",
+    "source": "original",
+    "license": "MIT",
+    "reviewedBy": "Claude Opus 5.6, second reader",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "path": "docs/images/pause.png",
+    "sha256": "4ab7ccdb6f7193184bfa42ec1df116daa4a973be4495fd105715c6031c45a186",
+    "source": "original",
+    "license": "MIT",
+    "reviewedBy": "Claude Opus 5.6, second reader",
+    "reviewedOn": "2026-12-28"
+  },
+  {
+    "path": "docs/images/ruin.png",
+    "sha256": "05135e526787b7fa8c6bc476767f75901794436f1a47d89d039b53a17950767e",
+    "source": "original",
+    "license": "MIT",
+    "reviewedBy": "Claude Opus 5.6, second reader",
+    "reviewedOn": "2026-12-28"
+  }
+]

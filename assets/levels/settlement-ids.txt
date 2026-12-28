@@ -1,0 +1,10 @@
+# Stable ids of the settlement's work sites, one line each: `site ID surface X Y`. The game refuses
+# this file when it does not match settlement.txt. An id never changes and is never reused; a site
+# that is removed stays listed as `site ID retired`.
+site 0 surface 32 11
+site 1 surface 32 17
+site 2 surface 23 20
+site 3 surface 29 20
+site 4 surface 35 20
+site 5 surface 41 20
+site 6 surface 32 23

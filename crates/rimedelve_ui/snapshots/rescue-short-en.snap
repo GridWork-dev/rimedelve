@@ -1,0 +1,26 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+rescue-short-en | Rescue | short | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells e5687cb4b66494fe
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                    + frozen party ------------------------+                    
+                    |a frozen party is within reach        |                    
+                    |thawing costs 30 torch, you have 17   |                    
+                    |not enough torch to thaw (30 needed)  |                    
+                    |skipping costs nothing now            |                    
+                    |6 workers stay off the jobs           |                    
+                    |frozen for 1 descent                  |                    
+                    |frozen parties: 2                     |                    
+                    |                                      |                    
+                    |> skip                                |                    
+                    |  thaw (30)                           |                    
+                    |up/down move  enter choose  esc back  |                    
+                    +--------------------------------------+

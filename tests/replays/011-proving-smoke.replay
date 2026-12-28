@@ -1,0 +1,10 @@
+rimedelve-replay 1
+level proving
+rules assets/data/rules.txt
+party villagers
+level-hash 0x60efb7eb1eaf8f60
+rules-hash 0x1e897939f8affc08
+keys t.td...ccs
+check 10 state=0xdd738d73fa8f2911
+keys ......
+end outcome=Ongoing tick=56 state=0xaf995a86d43bf97c

@@ -1,0 +1,20 @@
+rimedelve-replay 2
+ruin ruin
+rules assets/data/rules.txt
+ruin-hash 0x0ea24f21059f5fdf
+rules-hash 0x1e897939f8affc08
+campaign-start 0x790665396aefbfdd
+descent party=villagers options=default
+keys ecddddeeee
+check 10 state=0xc10514b35e112a11
+keys ccdddedcza
+check 20 state=0xaaa629819e464acb
+keys qaaaazaaqw
+check 30 state=0x458992118f51adc0
+keys seddcdddde
+check 40 state=0x6b5513c8e33a3366
+keys dczaqaaaaa
+check 50 state=0xc90bbfcfc6c4e1a7
+keys aaaaaazaqu
+end outcome=Extracted tick=496 state=0x79e915973f520108 campaign=0x2649ac60bc90ed1d
+campaign state=0x2649ac60bc90ed1d

@@ -1,0 +1,35 @@
+---
+source: crates/rimedelve_render/src/world_view.rs
+expression: frame_snapshot(&second)
+---
+
+
+
+
+
+
+
+
+
+
+
+                                     #####
+                                    #.....#
+                                    #..>..#
+                                    #.....#
+                                     #####
+
+
+
+
+
+
+
+
+
+
+
+torch 117  tick 12  hash b4937fcb786a49fe
+Guard 6/6  Scout 4/4  Torchbearer 4/4  home 4/7  steps 3
+stairs to floor 2
+hash b4937fcb786a49fe

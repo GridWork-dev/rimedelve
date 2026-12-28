@@ -1,0 +1,51 @@
+rimedelve-replay 2
+ruin rescuex
+rules tests/replays/settlement/rules-fixture.txt
+ruin-hash 0xc88316e2043d86fb
+rules-hash 0xd79623c4f6d92790
+campaign-start 0x5f965ab24cbb56ef
+surface assets/levels/settlement.txt
+surface-ids assets/levels/settlement-ids.txt
+surface-hash 0xf089739d5e70ea90
+settlement settled
+descent party=villagers options=default
+keys ccszeddewa
+check 10 state=0x9858d2bbece25418
+keys azawczeedc
+check 20 state=0x8d65a430702e39da
+keys wecdcdcwcd
+check 30 state=0x7a241ee54594f3a4
+keys eeczzzaaaa
+check 40 state=0xebf74f94ccc7978c
+keys aqqqcecdec
+check 50 state=0x0256482e8bd16ebf
+keys eeecczzzaa
+check 60 state=0xc686a5b40d932b11
+keys aaaqqqeeed
+check 70 state=0x143f7d52dc607087
+keys dddddcccfd
+check 80 state=0x6530c5c562555bea
+keys deczqaazzz
+check 90 state=0xfe2bac6bd608ce3c
+keys aaaaaaaaqq
+check 100 state=0x1ff5ea6a9b4d7c0c
+keys qqqu
+end outcome=Extracted tick=672 state=0xb5d87d42c229ffe0 campaign=0xaf7a8f1fc5f7e52c
+buy lantern campaign=0x945fc74dec190880
+tick 30 campaign=0xd7c3651fc1e5dcad
+descent party=villagers options=default
+keys edccceeedc
+check 10 state=0xcbdfc7390265e927
+keys cccczaaaaa
+check 20 state=0xebc2b3a491cfdc4e
+keys qqqeeedddd
+check 30 state=0x0ca1c489754aa2da
+keys ddcccddece
+check 40 state=0x0aedaf51f15d4a86
+keys ddzzzzaaqa
+check 50 state=0x4d8167e3a128e2ee
+keys azzzaaaaaa
+check 60 state=0x461dbeb780c59c34
+keys aaqqqqqu
+end outcome=Extracted tick=528 state=0xb758e05449f82968 campaign=0x18709d413a6fb34f
+campaign state=0x18709d413a6fb34f

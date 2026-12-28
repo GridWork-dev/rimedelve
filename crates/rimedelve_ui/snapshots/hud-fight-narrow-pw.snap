@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-fight-narrow-pw | Hud | fight | pw | 960x576
+ui 80x24 scale 2 locale pw
+ui_cells fbefb1c807726f48
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+ｔｏｒｃｈ　１７  ｔｉｃｋ　４２  ＴＨＥＲＭＡＬ                                
+Ｇ　５／１２  Ｓ　９／９  Ｔ　２／９  ｈｏｍｅ　７／７                          
+ｙｏｕ　ｈｉｔ　ｈｕｓｋ　－２　（３　ｌｅｆｔ） | ｓｐｉｔｔｅｒ　ｎｏｔｉｃｅ 
+[ｍｅｎｕ] [ｌｏｇ] [ｔｈｅｒｍａｌ]

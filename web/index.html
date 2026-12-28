@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Rimedelve</title>
+    <!-- No favicon: an empty data URL stops the browser asking for /favicon.ico. -->
+    <link rel="icon" href="data:," />
+    <!-- The shell runs before the wasm and says what failed if a file does not load. The
+         initializer reports the wasm's download progress to it. -->
+    <script data-trunk src="shell.js"></script>
+    <!-- If shell.js itself does not load, this script still says so and makes the Reload button
+         work. It is inline for that reason, so a Content-Security-Policy would need its hash. -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var reload = document.getElementById("reload");
+        if (reload) {
+          reload.addEventListener("click", function () {
+            location.reload();
+          });
+        }
+        if (!window.__rimedelveShell) {
+          var text = document.getElementById("failure-text");
+          var loading = document.getElementById("loading");
+          var panel = document.getElementById("failure");
+          if (text) text.textContent = "The file shell.js did not load.";
+          if (loading) loading.hidden = true;
+          if (panel) panel.hidden = false;
+        }
+      });
+    </script>
+    <link
+      data-trunk
+      rel="rust"
+      href="../crates/rimedelve_client"
+      data-bin="rimedelve_client"
+      data-cargo-profile-release="web-release"
+      data-wasm-opt="z"
+      data-initializer="initializer.js"
+    />
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #0b1016;
+        color: #9fb4c6;
+        font-family: ui-monospace, Menlo, Consolas, monospace;
+      }
+      main {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* A canvas wider than the window (the page's minimum is 960 by 576) scrolls from its
+           left edge instead of being cut off on both sides. */
+        align-items: safe center;
+        justify-content: center;
+        gap: 1rem;
+      }
+      /* The page sets the canvas's size from the window: 1280 by 800 until it knows the window,
+         then the window's size, but never under 960 by 576. */
+      canvas {
+        width: 1280px;
+        height: 800px;
+        flex: none;
+        image-rendering: pixelated;
+        background: #0b1016;
+      }
+      /* The canvas holds the focus so that the game hears keys. A focus ring would be drawn over
+         its edge pixels. */
+      canvas:focus,
+      canvas:focus-visible {
+        outline: none;
+      }
+      #message {
+        font-size: 1.25rem;
+        color: #ff9a4d;
+      }
+      /* The page's own text: the loading line, the failure panel, "WebGPU is required" with its
+         reason, and the notice for touch devices. The canvas fills the window, so text after it
+         would start below the first screen. It is laid over the top of the window instead, on a
+         solid background, where a visitor looks first and the Reload button is in view. The wrapper
+         takes no clicks; its lines do. */
+      #status {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 1rem 0;
+        pointer-events: none;
+      }
+      #status > * {
+        pointer-events: auto;
+        background: rgba(11, 16, 22, 0.94);
+      }
+      [hidden] {
+        display: none !important;
+      }
+      #loading,
+      #reason,
+      #advice,
+      #notice,
+      #failure {
+        margin: 0;
+        max-width: 640px;
+        padding: 0 1rem;
+        text-align: center;
+        line-height: 1.4;
+      }
+      #failure {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+      }
+      #failure-text {
+        margin: 0;
+        font-size: 1.25rem;
+        color: #ff9a4d;
+      }
+      #reload {
+        font: inherit;
+        color: #0b1016;
+        background: #9fb4c6;
+        border: 0;
+        padding: 0.4rem 1.2rem;
+        cursor: pointer;
+      }
+      #notice {
+        color: #ff9a4d;
+      }
+      /* The banner that web_save.rs shows when saving fails. Its styles are here and not in style
+         attributes, so that a Content-Security-Policy does not have to allow those. */
+      #save-banner {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 8px 12px;
+        background: #5a1d1d;
+        color: #fff;
+        font: 14px monospace;
+        z-index: 10;
+      }
+      #save-retry {
+        margin-left: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <canvas id="canvas" width="1280" height="800" tabindex="0"></canvas>
+      <!-- The one line of page text that exists before the wasm does. -->
+      <div id="status">
+        <p id="loading" role="status">Loading Rimedelve...</p>
+        <p id="message" hidden></p>
+        <p id="reason" hidden></p>
+        <p id="advice" hidden></p>
+        <p id="notice" hidden></p>
+        <div id="failure" role="alert" hidden>
+          <p id="failure-text"></p>
+          <button id="reload" type="button">Reload</button>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

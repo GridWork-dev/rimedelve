@@ -1,0 +1,32 @@
+---
+source: crates/rimedelve_ui/tests/gallery.rs
+expression: frame
+---
+hud-fight-narrow-en | Hud | fight | en | 960x576
+ui 80x24 scale 2 locale en
+ui_cells 50eedd3b3539426b
+tofu 0 misses 0
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+                                                                                
+torch 17  tick 42  hash 0123456789abcdef  THERMAL                               
+Guard 5/12  Scout 9/9  Torchbearer 2/9  home 7/7  steps 5                       
+you hit husk -2 (3 left) | spitter notices you | husk hits Guard -3 | Scout is d
+[menu] [log] [thermal]
